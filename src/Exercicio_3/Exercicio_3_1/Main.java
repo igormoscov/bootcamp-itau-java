@@ -1,10 +1,12 @@
 package Exercicio_3.Exercicio_3_1;
 
+import java.util.Locale;
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
 
+        Locale.setDefault(Locale.US);
         Scanner scanner = new Scanner(System.in);
         int opcao;
 
@@ -49,6 +51,6 @@ public class Main {
             }
         } while (opcao != 0);
 
-
+        scanner.close();
     }
 }
